@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator" aria-label="Calculatrice">
+    <div class="display" aria-live="polite">
+      <div class="expression" id="expression"></div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="keys">
+      <button class="key fn" data-action="clear" title="Effacer tout (Échap)">C</button>
+      <button class="key fn" data-action="backspace" title="Effacer (Retour arrière)">⌫</button>
+      <button class="key fn" data-value="(">(</button>
+      <button class="key fn" data-value=")">)</button>
+
+      <button class="key" data-value="7">7</button>
+      <button class="key" data-value="8">8</button>
+      <button class="key" data-value="9">9</button>
+      <button class="key op" data-value="/" title="Diviser">÷</button>
+
+      <button class="key" data-value="4">4</button>
+      <button class="key" data-value="5">5</button>
+      <button class="key" data-value="6">6</button>
+      <button class="key op" data-value="*" title="Multiplier">×</button>
+
+      <button class="key" data-value="1">1</button>
+      <button class="key" data-value="2">2</button>
+      <button class="key" data-value="3">3</button>
+      <button class="key op" data-value="-" title="Soustraire">−</button>
+
+      <button class="key fn" data-value="%" title="Pourcentage">%</button>
+      <button class="key" data-value="0">0</button>
+      <button class="key" data-value=".">,</button>
+      <button class="key op" data-value="+" title="Additionner">+</button>
+
+      <button class="key equals" data-action="evaluate" title="Calculer (Entrée)">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
